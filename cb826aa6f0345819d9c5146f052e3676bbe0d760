@@ -1,12 +1,12 @@
 {
   "checks": {
     "zuul-check:plugins_avatars-external": {
-      "state": "SCHEDULED",
-      "message": "Change has been enqueued in check",
+      "state": "RUNNING",
+      "message": "Jobs have started running",
       "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/331959,4",
       "started": "2022-03-04T09:23:54Z",
       "created": "2022-03-04T09:23:54Z",
-      "updated": "2022-03-04T09:23:54Z"
+      "updated": "2022-03-04T09:23:59Z"
     }
   }
 }
