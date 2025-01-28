@@ -1,12 +1,13 @@
 {
   "checks": {
     "zuul-check:plugins_avatars-external": {
-      "state": "RUNNING",
-      "message": "Jobs have started running",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/449301,1",
+      "state": "SUCCESSFUL",
+      "message": "Change passed all voting jobs",
+      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/ce0fdb7fcc784b82b3742809177dfc2e",
       "started": "2025-01-28T13:15:43Z",
+      "finished": "2025-01-28T13:19:39Z",
       "created": "2025-01-28T13:15:44Z",
-      "updated": "2025-01-28T13:15:48Z"
+      "updated": "2025-01-28T13:19:40Z"
     }
   }
 }
