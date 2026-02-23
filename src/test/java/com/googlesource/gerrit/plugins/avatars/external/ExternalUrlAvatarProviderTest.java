@@ -54,7 +54,7 @@ public class ExternalUrlAvatarProviderTest {
     when(user.getAccount()).thenReturn(account);
     when(user.getUserName()).thenReturn(Optional.of("JDoe"));
 
-    when(account.preferredEmail()).thenReturn("john.doe@example.com");
+    when(account.effectiveAvatarEmail()).thenReturn("john.doe@example.com");
 
     avatarProvider = new ExternalUrlAvatarProvider(cfgFactory, PLUGIN_NAME, CANONICAL_WEB_URL);
   }
