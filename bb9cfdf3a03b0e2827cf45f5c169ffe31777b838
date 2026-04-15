@@ -1,13 +1,9 @@
 {
   "checks": {
     "zuul-check:plugins_avatars-external": {
-      "state": "FAILED",
-      "message": "Change failed",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/878e5887025e47d9a7d99c40480dcf06",
-      "started": "2026-04-14T14:46:42Z",
-      "finished": "2026-04-14T14:52:19Z",
+      "state": "NOT_STARTED",
       "created": "2026-04-14T14:46:43Z",
-      "updated": "2026-04-14T14:52:20Z"
+      "updated": "2026-04-15T07:33:13Z"
     }
   }
 }
