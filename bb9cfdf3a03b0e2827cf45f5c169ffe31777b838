@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d406c502_2b55fd13",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1011323
+      },
+      "writtenOn": "2026-04-16T07:12:11Z",
+      "side": 1,
+      "message": "Replace with: `:avatars-external__plugin`.",
+      "range": {
+        "startLine": 24,
+        "startChar": 9,
+        "endLine": 24,
+        "endChar": 44
+      },
+      "revId": "bb9cfdf3a03b0e2827cf45f5c169ffe31777b838",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f526f154_0e97fcb7",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1011323
+      },
+      "writtenOn": "2026-04-16T07:12:11Z",
+      "side": 1,
+      "message": "This helper target isn’t needed. `gerrit_plugin_tests` already provides the Plugin API and acceptance framework dependencies.\n\nPlease remove `avatars-external__plugin_test_deps` and depend directly on `:avatars-external__plugin` (and any additional libraries like `//lib/mockito`) from the test target.",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 0
+      },
+      "revId": "bb9cfdf3a03b0e2827cf45f5c169ffe31777b838",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
